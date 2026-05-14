@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual env
+venv/
+.venv/
+env/
+
+# Secrets / config
+.env
+.env.local
+.streamlit/secrets.toml
+
+# Generated / preview artefacts (resumes contain PII)
+*.pdf
+*.docx
+preview_*
+optimized_resume.*
+
+# Personal sample resumes
+test_resume_sample.txt
+sample_*.txt
+my_resume.*
+
+# Uploads
+uploads/
+tmp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+.DS_Store
