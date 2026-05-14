@@ -1,5 +1,7 @@
 # 📄 Resumetrix — AI Resume Analyzer
 
+🚀 **Live demo:** [resumetrix-by-shivani.streamlit.app](https://resumetrix-by-shivani.streamlit.app)
+
 A Streamlit app that compares your resume against a job description, scores the match, runs an ATS compatibility check, and generates an optimized PDF / Word resume tailored to the JD.
 
 **Fully local — no API keys, no external LLM calls, no data leaves your machine.**
